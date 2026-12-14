@@ -50,11 +50,11 @@
       ],
 
       salones: [
-        { id: 'A-105', bloque: 'A', piso: 1, referencia: 'Entrando por la portería principal, a la derecha.' },
-        { id: 'A-210', bloque: 'A', piso: 2, referencia: 'Escalera central, segunda puerta.' },
-        { id: 'B-201', bloque: 'B', piso: 2, referencia: 'Frente a la sala de sistemas.' },
-        { id: 'B-305', bloque: 'B', piso: 3, referencia: 'Al final del pasillo, junto al ascensor.' },
-        { id: 'C-304', bloque: 'C', piso: 3, referencia: 'Sube por la escalera junto a la cafetería.' }
+        { id: 'A-105', desdePorteria: 2, bloque: 'A', piso: 1, referencia: 'Entrando por la portería principal, a la derecha.' },
+        { id: 'A-210', desdePorteria: 3, bloque: 'A', piso: 2, referencia: 'Escalera central, segunda puerta.' },
+        { id: 'B-201', desdePorteria: 4, bloque: 'B', piso: 2, referencia: 'Frente a la sala de sistemas.' },
+        { id: 'B-305', desdePorteria: 5, bloque: 'B', piso: 3, referencia: 'Al final del pasillo, junto al ascensor.' },
+        { id: 'C-304', desdePorteria: 6, bloque: 'C', piso: 3, referencia: 'Sube por la escalera junto a la cafetería.' }
       ],
 
       cursos: [

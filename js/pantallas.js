@@ -87,13 +87,11 @@
         } else {
           var s = c.salon;
           h += '<div class="aviso aviso-cambio" role="status">' + ic('salon') + '<div><p class="t-fuerte">' + esc(c.curso.nombre) + ' cambió de salón</p>' +
-            '<p class="t-pequeno">Hoy es en el ' + esc(s.id) + ', bloque ' + esc(s.bloque) + ', piso ' + s.piso + '. ' + esc(c.novedad.referencia || s.referencia) + '</p></div></div>';
+            '<p class="t-pequeno">Hoy es en el ' + esc(s.id) + ', bloque ' + esc(s.bloque) + ', piso ' + s.piso + '. ' + esc(c.novedad.referencia || s.referencia) +
+            (s.desdePorteria ? ' Unos ' + s.desdePorteria + ' min a pie desde la portería principal.' : '') + '</p></div></div>';
         }
       });
-      if (!p.clases.some(function (c) { return c.novedad; }) && p.clases.length) {
-        h += '<div class="aviso aviso-ok-suave">' + ic('check') + '<div><p class="t-fuerte">Tus clases de hoy siguen igual</p><p class="t-pequeno">' +
-          esc(p.clases.map(function (c) { return c.curso.nombre + ' en el ' + c.salon.id; }).join(' y ')) + '.</p></div></div>';
-      }
+      // Sin novedades no se muestra ningún aviso (criterio de aceptación de HU-09).
       var s = p.sugerida;
       if (!s) {
         // RQF008: sin servicio.
