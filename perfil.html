@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ÚltimaRuta: movilidad para estudiantes de la jornada nocturna">
+<title>Perfil | ÚltimaRuta</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234039D8'/%3E%3Cpath d='M10 9h12a2 2 0 0 1 2 2v9H8v-9a2 2 0 0 1 2-2Zm-2 7h16M11 23v2m10-2v2' stroke='white' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body data-pagina="perfil">
+<div class="app">
+  <header class="barra-superior"><h1>Perfil</h1><button class="btn-icono" type="button" data-tema aria-label="Usar tema oscuro"><svg class="ic ic-24" aria-hidden="true"><use href="#i-luna"/></svg></button></header>
+  <main class="app-main con-nav">
+    <section class="tarjeta d-flex flex-column gap-1"><span class="t-seccion" id="nombre"></span><span class="text-secondary-ur" id="correo"></span></section>
+    <div id="volver-rol"></div>
+    <form class="tarjeta-borde d-flex flex-column gap-3" id="form-perfil">
+      <h2 class="t-seccion m-0">Tu salida</h2>
+      <div><label class="form-label" for="p-zona">Zona de destino</label><select class="form-select" id="p-zona" name="zona"></select></div>
+      <div><label class="form-label" for="p-margen">Minutos de margen</label><select class="form-select" id="p-margen" name="margen"><option value="3">3 minutos</option><option value="5">5 minutos</option><option value="10">10 minutos</option></select></div>
+      <fieldset><legend class="form-label">Tus clases</legend><div id="perfil-cursos" class="d-flex flex-column gap-1"></div></fieldset>
+      <button class="btn btn-secundario" type="submit">Guardar cambios</button>
+    </form>
+    <form class="tarjeta-borde d-flex flex-column gap-2" id="form-hora">
+      <h2 class="t-seccion m-0" id="hora">Hora de prueba</h2>
+      <p class="t-pequeno text-secondary-ur m-0">Para las pruebas de usabilidad y la demostración: la aplicación hace los cálculos como si fuera esta hora. Déjala vacía para usar la hora real.</p>
+      <div class="d-flex gap-2"><input class="form-control" type="time" name="hora" aria-labelledby="hora"><button class="btn btn-secundario" type="submit">Usar</button></div>
+      <button class="btn btn-texto align-self-start px-0" type="button" id="hora-real">Volver a la hora real</button>
+    </form>
+    <button class="btn btn-secundario w-100" type="button" data-tema><svg class="ic " aria-hidden="true"><use href="#i-luna"/></svg><span>Cambiar tema claro u oscuro</span></button>
+    <button class="btn btn-texto w-100" type="button" id="reiniciar">Restablecer datos de demostración</button>
+    <button class="btn btn-texto w-100" type="button" id="cerrar-sesion"><svg class="ic " aria-hidden="true"><use href="#i-salir"/></svg>Cerrar sesión</button>
+  </main>
+  <nav class="barra-inferior" aria-label="Navegación principal"><a href="inicio.html"><svg class="ic " aria-hidden="true"><use href="#i-inicio"/></svg><span>Inicio</span></a><a href="rutas.html"><svg class="ic " aria-hidden="true"><use href="#i-rutas"/></svg><span>Rutas</span></a><a href="mis-grupos.html"><svg class="ic " aria-hidden="true"><use href="#i-grupo"/></svg><span>Grupos</span></a><a href="perfil.html" aria-current="page"><svg class="ic " aria-hidden="true"><use href="#i-perfil"/></svg><span>Perfil</span></a></nav>
+</div>
+<script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="js/logica.js"></script>
+<script src="js/semilla.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pantallas.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ÚltimaRuta: movilidad para estudiantes de la jornada nocturna">
+<title>Rutas | ÚltimaRuta</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234039D8'/%3E%3Cpath d='M10 9h12a2 2 0 0 1 2 2v9H8v-9a2 2 0 0 1 2-2Zm-2 7h16M11 23v2m10-2v2' stroke='white' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body data-pagina="rutas">
+<div class="app">
+  <header class="barra-superior"><h1>Rutas hacia tu zona</h1><button class="btn-icono" type="button" data-tema aria-label="Usar tema oscuro"><svg class="ic ic-24" aria-hidden="true"><use href="#i-luna"/></svg></button></header>
+  <main class="app-main con-nav" style="gap:12px">
+    <div class="chips" id="zonas" role="radiogroup" aria-label="Zona de destino"></div>
+    <p class="t-pequeno text-secondary-ur m-0" id="nota-origen"></p>
+    <div class="d-flex flex-column gap-2" id="lista-rutas"></div>
+  </main>
+  <nav class="barra-inferior" aria-label="Navegación principal"><a href="inicio.html"><svg class="ic " aria-hidden="true"><use href="#i-inicio"/></svg><span>Inicio</span></a><a href="rutas.html" aria-current="page"><svg class="ic " aria-hidden="true"><use href="#i-rutas"/></svg><span>Rutas</span></a><a href="mis-grupos.html"><svg class="ic " aria-hidden="true"><use href="#i-grupo"/></svg><span>Grupos</span></a><a href="perfil.html"><svg class="ic " aria-hidden="true"><use href="#i-perfil"/></svg><span>Perfil</span></a></nav>
+</div>
+<script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="js/logica.js"></script>
+<script src="js/semilla.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pantallas.js"></script>
+</body>
+</html>

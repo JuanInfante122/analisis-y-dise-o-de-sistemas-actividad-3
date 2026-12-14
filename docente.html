@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ÚltimaRuta: movilidad para estudiantes de la jornada nocturna">
+<title>Novedades de mis clases | ÚltimaRuta</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234039D8'/%3E%3Cpath d='M10 9h12a2 2 0 0 1 2 2v9H8v-9a2 2 0 0 1 2-2Zm-2 7h16M11 23v2m10-2v2' stroke='white' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body data-pagina="docente">
+<div class="app">
+  <header class="barra-superior"><h1>Novedades de mis clases</h1><a class="btn-icono" href="perfil.html" aria-label="Perfil"><svg class="ic ic-24" aria-hidden="true"><use href="#i-perfil"/></svg></a><button class="btn-icono" type="button" data-tema aria-label="Usar tema oscuro"><svg class="ic ic-24" aria-hidden="true"><use href="#i-luna"/></svg></button></header>
+  <main class="app-main" style="padding-top:20px">
+    <p class="text-secondary-ur m-0">Tus estudiantes lo ven en su inicio en menos de un minuto.</p>
+    <form class="d-flex flex-column gap-3" id="form-novedad" novalidate>
+      <div><label class="form-label" for="clase">Clase</label><select class="form-select" id="clase" name="curso" data-campo="curso"></select><div class="form-text">Solo aparecen tus clases.</div><div class="invalid-feedback d-block" data-error="curso" hidden></div></div>
+      <div><label class="form-label" for="fecha">Día</label><select class="form-select" id="fecha" name="fecha" data-campo="fecha"></select><div class="invalid-feedback d-block" data-error="fecha" hidden></div></div>
+      <div><span class="form-label d-block">¿Qué pasó?</span><div class="segmentado" role="radiogroup" aria-label="Tipo de novedad"><input type="radio" class="btn-check" name="novedad" id="n-cambio" value="cambio" checked><label class="btn" for="n-cambio">Cambio de salón</label><input type="radio" class="btn-check" name="novedad" id="n-cancelada" value="cancelada"><label class="btn" for="n-cancelada">Clase cancelada</label></div></div>
+      <div data-solo-cambio><label class="form-label" for="salon">Nuevo salón</label><select class="form-select" id="salon" name="salon" data-campo="salon"></select><div class="invalid-feedback d-block" data-error="salon" hidden></div></div>
+      <div data-solo-cambio><label class="form-label" for="ref">Referencia (opcional)</label><input class="form-control" id="ref" name="ref" data-campo="referencia" maxlength="80"><div class="form-text">Ayuda a encontrar el salón. Máximo 80 caracteres.</div><div class="invalid-feedback d-block" data-error="referencia" hidden></div></div>
+      <button class="btn btn-primary w-100" type="submit">Publicar aviso</button>
+    </form>
+    <h2 class="t-seccion m-0 mt-2">Avisos publicados</h2>
+    <div class="d-flex flex-column gap-2" id="publicados"></div>
+  </main>
+</div>
+<script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="js/logica.js"></script>
+<script src="js/semilla.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pantallas.js"></script>
+</body>
+</html>

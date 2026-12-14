@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ÚltimaRuta: movilidad para estudiantes de la jornada nocturna">
+<title>Crear grupo de salida | ÚltimaRuta</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234039D8'/%3E%3Cpath d='M10 9h12a2 2 0 0 1 2 2v9H8v-9a2 2 0 0 1 2-2Zm-2 7h16M11 23v2m10-2v2' stroke='white' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body data-pagina="crear-grupo">
+<div class="app">
+  <header class="barra-superior con-atras"><a class="btn-icono" href="rutas.html" aria-label="Volver"><svg class="ic ic-24" aria-hidden="true"><use href="#i-atras"/></svg></a><h1>Crear grupo de salida</h1><button class="btn-icono" type="button" data-tema aria-label="Usar tema oscuro"><svg class="ic ic-24" aria-hidden="true"><use href="#i-luna"/></svg></button></header>
+  <main class="app-main" style="padding-top:20px">
+    <div class="contexto" id="contexto"></div>
+    <form class="d-flex flex-column gap-3 flex-grow-1" id="form-grupo" novalidate>
+      <div><label class="form-label" for="punto">Punto de encuentro</label><select class="form-select" id="punto" name="punto" data-campo="punto" aria-describedby="ayuda-punto"></select><div class="form-text" id="ayuda-punto">Dónde se reúnen antes de salir. Solo puntos dentro del campus, por ejemplo la portería principal.</div><div class="invalid-feedback d-block" data-error="punto" hidden></div></div>
+      <div><label class="form-label" for="hora">Hora de salida</label><input class="form-control" id="hora" name="hora" data-campo="hora" type="time" aria-describedby="ayuda-hora"><div class="form-text" id="ayuda-hora"></div><div class="invalid-feedback d-block" data-error="hora" hidden></div></div>
+      <div><span class="form-label d-block" id="cupo-l">Cupo máximo</span><div class="cupo" data-cupo data-campo="cupo" role="group" aria-labelledby="cupo-l"><button type="button" aria-label="Quitar una persona"><svg class="ic " aria-hidden="true"><use href="#i-menos"/></svg></button><output id="cupo-out" aria-live="polite">4 personas</output><input type="hidden" name="cupo" value="4"><button type="button" data-mas aria-label="Agregar una persona"><svg class="ic " aria-hidden="true"><use href="#i-mas"/></svg></button></div><div class="form-text">Cuántas personas pueden unirse contándote a ti: entre 2 y 8. Por ejemplo, 4.</div><div class="invalid-feedback d-block" data-error="cupo" hidden></div></div>
+      <button class="btn btn-primary w-100 mt-auto" type="submit" id="btn-publicar">Publicar grupo</button>
+    </form>
+  </main>
+</div>
+<script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="js/logica.js"></script>
+<script src="js/semilla.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pantallas.js"></script>
+</body>
+</html>
